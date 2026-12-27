@@ -6,13 +6,22 @@ Aircraft labels with a font that is easy to read.
 
 ![Radar Labels](images/radar-labels.png)
 
+## Install and use, in short
+
+1. Download [`Radar-Labels-Setup.exe`](download/Radar-Labels-Setup.exe?raw=true), close EuroScope and open the installer. Choose the **Plugins** folder of the package of your vACC.
+2. Open EuroScope: **OTHER SET** > **Plug-ins...** > **Load** > **Radar-Labels.dll**. In the same window, move your displays to the list **Allowed to draw on types**.
+3. Load the plug-in, then close and open EuroScope once.
+
+## Introduction
+
 ### What it is
 
-**Radar Labels** changes the font of the EuroScope labels to a radar font: upright, thin and with a plain zero.
+**Radar Labels** changes the font of the EuroScope labels to a radar font: upright, thin and with a plain zero. It also shows a small square in place of the next point when the aircraft goes to a place without a name.
 
 ### What it is for
 
 - Read the labels better.
+- See at once which aircraft are flying a given heading.
 
 ### What you need
 
@@ -70,15 +79,33 @@ Everything is on the project page, in the folder [`download`](download). Choose 
 | **2** | Aircraft symbol, with the trail and the speed vector. |
 | **3** | Green: coordinated with you. White: yours. |
 
+### The small square
+
+![The small square](images/label-square-numbered.png)
+
+| No. | What it is |
+|---|---|
+| **1** | A square with another one inside, in place of the next point: the aircraft goes to a coordinate, without a named point. |
+| **2** | The heading you gave it. |
+
+### When the square appears
+
+| What you see | Meaning |
+|---|---|
+| With a given heading | It stays until you remove the heading or give a direct. |
+| After a direct | It appears for 5 seconds and then shows the name of the point. |
+| Route with coordinates | It appears when the next point is a coordinate, such as 37N008W. |
+
 ## Step by step
 
 ### Using it
 
 1. Load the plug-in, then close and open EuroScope once.
 2. The labels change by themselves. There is nothing to set up.
+3. Give a heading to an aircraft: the square appears at the end of the second line.
 
 > [!NOTE]
-> The EuroScope files are not touched: without the plug-in everything goes back to how it was.
+> The square appears in the TopSky labels. The EuroScope files are not touched: without the plug-in everything goes back to how it was.
 
 ## If something goes wrong
 

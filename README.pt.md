@@ -6,13 +6,22 @@ As etiquetas dos aviões com uma letra fácil de ler.
 
 ![Radar Labels](images/radar-labels.png)
 
+## Instalar e usar, em resumo
+
+1. Descarrega [`Radar-Labels-Setup.exe`](download/Radar-Labels-Setup.exe?raw=true), fecha o EuroScope e abre o instalador. Escolhe a pasta **Plugins** do pacote da tua vACC.
+2. Abre o EuroScope: **OTHER SET** > **Plug-ins...** > **Load** > **Radar-Labels.dll**. Na mesma janela, passa os teus ecrãs para a lista **Allowed to draw on types**.
+3. Liga o plugin e fecha e abre o EuroScope uma vez.
+
+## Introdução
+
 ### O que é
 
-O **Radar Labels** muda a letra das etiquetas do EuroScope para uma letra de radar: direita, fina e com o zero sem traço.
+O **Radar Labels** muda a letra das etiquetas do EuroScope para uma letra de radar: direita, fina e com o zero sem traço. Também põe um quadrado pequeno no lugar do ponto seguinte quando o avião vai para um sítio sem nome.
 
 ### Para que serve
 
 - Ler melhor as etiquetas.
+- Ver logo que aviões vão com uma proa dada.
 
 ### O que é preciso
 
@@ -70,15 +79,33 @@ Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um*
 | **2** | Símbolo do avião, com o rasto e o vetor de velocidade. |
 | **3** | Verde: coordenado contigo. Branco: teu. |
 
+### O quadrado pequeno
+
+![O quadrado pequeno](images/label-square-numbered.png)
+
+| N.º | O que é |
+|---|---|
+| **1** | Um quadrado com outro dentro, no sítio do ponto seguinte: o avião vai para uma coordenada, sem ponto com nome. |
+| **2** | A proa que lhe deste. |
+
+### Quando aparece o quadrado
+
+| O que se vê | Significado |
+|---|---|
+| Com uma proa dada | Fica até tirares a proa ou dares um direto. |
+| Depois de um direto | Aparece 5 segundos e depois mostra o nome do ponto. |
+| Rota com coordenadas | Aparece quando o ponto seguinte é uma coordenada, como 37N008W. |
+
 ## Passo a passo
 
 ### Usar
 
 1. Liga o plugin e fecha e abre o EuroScope uma vez.
 2. As etiquetas mudam sozinhas. Não há nada para configurar.
+3. Dá uma proa a um avião: no fim da segunda linha aparece o quadrado.
 
 > [!NOTE]
-> Os ficheiros do EuroScope não são mexidos: sem o plugin volta tudo ao que era.
+> O quadrado aparece nas etiquetas do TopSky. Os ficheiros do EuroScope não são mexidos: sem o plugin volta tudo ao que era.
 
 ## Se algo correr mal
 
