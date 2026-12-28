@@ -2,13 +2,15 @@
 
 Aircraft labels with a font that is easy to read.
 
-**English** · [Português](README.pt.md) · [Download](download) · [Manual in PDF](manual/Radar-Labels-Manual-EN.pdf)
+**English** · [Português](README.pt.md) · [Download](https://github.com/pmlgdfp/Radar-Labels/releases/latest) · [Manual in PDF](manual/Radar-Labels-Manual-EN.pdf)
+
+![Downloads](https://img.shields.io/github/downloads/pmlgdfp/Radar-Labels/total?label=downloads)
 
 ![Radar Labels](images/radar-labels.png)
 
 ## Install and use, in short
 
-1. Download [`Radar-Labels-Quick.exe`](download/Radar-Labels-Quick.exe?raw=true), close EuroScope and double-click it. It installs everything by itself.
+1. Download [`Radar-Labels-Quick.exe`](https://github.com/pmlgdfp/Radar-Labels/releases/latest/download/Radar-Labels-Quick.exe), close EuroScope and double-click it. It installs everything by itself.
 2. Open EuroScope: it is already on.
 3. Load the plug-in, then close and open EuroScope once.
 
@@ -33,14 +35,14 @@ There is also the normal installer, the `.zip` and the single files: see [Instal
 
 ### What there is to download
 
-Everything is on the project page, in the folder [`download`](download). Choose **one** of these files:
+Everything is on the project page, in [Releases](https://github.com/pmlgdfp/Radar-Labels/releases/latest). Choose **one** of these files:
 
 | File | What it is for |
 |---|---|
-| [`Radar-Labels-Quick.exe`](download/Radar-Labels-Quick.exe?raw=true) | Quick. Double-click it and it is done: it finds EuroScope, installs the tool and switches it on. Double-click it again to take it out. |
-| [`Radar-Labels-Setup.exe`](download/Radar-Labels-Setup.exe?raw=true) | Normal. Installer where you choose the folder. |
-| [`Radar-Labels.zip`](download/Radar-Labels.zip?raw=true) | The plug-in, this manual and the licences, to copy by hand. |
-| [`Radar-Labels.dll`](download/Radar-Labels.dll?raw=true) | Only the plug-in. |
+| [`Radar-Labels-Quick.exe`](https://github.com/pmlgdfp/Radar-Labels/releases/latest/download/Radar-Labels-Quick.exe) | Quick. Double-click it and it is done: it finds EuroScope, installs the tool and switches it on. Double-click it again to take it out. |
+| [`Radar-Labels-Setup.exe`](https://github.com/pmlgdfp/Radar-Labels/releases/latest/download/Radar-Labels-Setup.exe) | Normal. Installer where you choose the folder. |
+| [`Radar-Labels.zip`](https://github.com/pmlgdfp/Radar-Labels/releases/latest/download/Radar-Labels.zip) | The plug-in, this manual and the licences, to copy by hand. |
+| [`Radar-Labels.dll`](https://github.com/pmlgdfp/Radar-Labels/releases/latest/download/Radar-Labels.dll) | Only the plug-in. |
 
 ### The quick way
 

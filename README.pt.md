@@ -2,13 +2,15 @@
 
 As etiquetas dos aviões com uma letra fácil de ler.
 
-[English](README.md) · **Português** · [Descarregar](download) · [Manual em PDF](manual/Radar-Labels-Manual-PT.pdf)
+[English](README.md) · **Português** · [Descarregar](https://github.com/pmlgdfp/Radar-Labels/releases/latest) · [Manual em PDF](manual/Radar-Labels-Manual-PT.pdf)
+
+![Downloads](https://img.shields.io/github/downloads/pmlgdfp/Radar-Labels/total?label=downloads)
 
 ![Radar Labels](images/radar-labels.png)
 
 ## Instalar e usar, em resumo
 
-1. Descarrega [`Radar-Labels-Quick.exe`](download/Radar-Labels-Quick.exe?raw=true), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
+1. Descarrega [`Radar-Labels-Quick.exe`](https://github.com/pmlgdfp/Radar-Labels/releases/latest/download/Radar-Labels-Quick.exe), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
 2. Abre o EuroScope: já está ligado.
 3. Liga o plugin e fecha e abre o EuroScope uma vez.
 
@@ -33,14 +35,14 @@ O **Radar Labels** muda a letra das etiquetas do EuroScope para uma letra de rad
 
 ### O que há para descarregar
 
-Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um** destes ficheiros:
+Está tudo na página do projeto, nos [Releases](https://github.com/pmlgdfp/Radar-Labels/releases/latest). Escolhe **um** destes ficheiros:
 
 | Ficheiro | Para que serve |
 |---|---|
-| [`Radar-Labels-Quick.exe`](download/Radar-Labels-Quick.exe?raw=true) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
-| [`Radar-Labels-Setup.exe`](download/Radar-Labels-Setup.exe?raw=true) | Normal. Instalador em que escolhes a pasta. |
-| [`Radar-Labels.zip`](download/Radar-Labels.zip?raw=true) | O plugin, este manual e as licenças, para copiar à mão. |
-| [`Radar-Labels.dll`](download/Radar-Labels.dll?raw=true) | Só o plugin. |
+| [`Radar-Labels-Quick.exe`](https://github.com/pmlgdfp/Radar-Labels/releases/latest/download/Radar-Labels-Quick.exe) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
+| [`Radar-Labels-Setup.exe`](https://github.com/pmlgdfp/Radar-Labels/releases/latest/download/Radar-Labels-Setup.exe) | Normal. Instalador em que escolhes a pasta. |
+| [`Radar-Labels.zip`](https://github.com/pmlgdfp/Radar-Labels/releases/latest/download/Radar-Labels.zip) | O plugin, este manual e as licenças, para copiar à mão. |
+| [`Radar-Labels.dll`](https://github.com/pmlgdfp/Radar-Labels/releases/latest/download/Radar-Labels.dll) | Só o plugin. |
 
 ### Rápido
 
